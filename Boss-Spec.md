@@ -1,12 +1,11 @@
 This spec checks if a pokemon is generally a boss.
 
 Aliases:
-* `b`
-* `boss`
+* `isboss`
 
-You can do `boss:true`, `boss:1`, `b`, or `boss` for true.
+You can do `isboss`, `isboss:1`, or `isboss` for true.
 
-Whilst, `boss:false`, `boss:0` or any of the true versions prefixed with `!`. For example, `!b` or `!boss:true`.
+Whilst, `isboss`, `isboss:0` or any of the true versions prefixed with `!`. For example, `!isboss` or `!isboss:true`.
 
 It is not used to create pokemon.
 
