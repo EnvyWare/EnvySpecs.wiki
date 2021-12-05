@@ -9,3 +9,5 @@ Aliases:
 * `dbspec`
 * `dspec`
 * `spectest`
+
+![](https://i.gyazo.com/e42095222394193538450b165458eb47.mp4)
