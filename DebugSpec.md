@@ -10,4 +10,4 @@ Aliases:
 * `dspec`
 * `spectest`
 
-![](https://i.gyazo.com/e42095222394193538450b165458eb47.mp4)
+[Example Video](https://i.gyazo.com/e42095222394193538450b165458eb47.mp4)
