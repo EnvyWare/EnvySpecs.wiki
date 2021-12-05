@@ -1,0 +1,11 @@
+The debug spec command finds the entity you're looking at and tests the spec in the command arguments against it.
+
+For example, `/debugspec isLegendary:true isboss:false` will check if the pokemon you're looking at is a legendary pokemon and not a boss
+
+Permission: `envy.specs.forge.command.debug`
+
+Aliases:
+* `debugspec`
+* `dbspec`
+* `dspec`
+* `spectest`
